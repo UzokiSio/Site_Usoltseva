@@ -1,0 +1,129 @@
+.words {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  grid-template-areas:
+    "b3 b3"
+    "b2 b1";
+  gap: 20px;
+}
+.words_b1 {
+  grid-area: b1;
+  border: 2px solid #305146;
+  border-radius: 6px;
+  padding: 16px;
+  min-width: 0;
+}
+.words_b2 {
+  grid-area: b2;
+  border: 2px solid #305146;
+  border-radius: 6px;
+  padding: 16px;
+  min-width: 0;
+}
+.words_b3 {
+  grid-area: b3;
+  border: 2px solid #305146;
+  border-radius: 6px;
+  padding: 16px;
+  min-width: 0;
+}
+.words_label {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: #305146;
+}
+
+.words_form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.words_input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  font: inherit;
+  color: #305146;
+  background: #ffffff;
+  border: 2px solid #305146;
+  border-radius: 6px;
+}
+.words_input:focus {
+  outline: 3px solid #5fe9a2;
+}
+.words_form .btn {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.words_array {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  color: #4f6458;
+  overflow-wrap: anywhere;
+}
+.words_out {
+  min-height: 120px;
+  padding: 12px 14px;
+  border: 2px solid #305146;
+  border-radius: 6px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.words_field {
+  position: relative;
+  min-height: 420px;
+  border: 2px dashed #305146;
+  border-radius: 6px;
+  background: #f1faf5;
+  overflow: hidden;
+}
+
+.words_strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-height: 70px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 50%;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  transition: 
+    box-shadow 0.15s ease,
+    transform 0.15s ease;
+}
+.chip:hover {
+  box-shadow: 0 3px 8px #424f47;
+}
+.chip_drag {
+  z-index: 1000;
+  cursor: grabbing;
+  box-shadow: 0 8px 18px #535c57;
+  will-change: transform;
+}
+
+@media (max-width: 760px) {
+  .words {
+    grid-template-columns: 1fr;
+    grid-template-areas: "b1" "b3"
+      "b2";
+  }
+  .words_field {
+    min-height: 320px;
+  }
+  .words_form {
+    flex-direction: column;
+  }
+}
