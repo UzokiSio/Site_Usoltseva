@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Рейтинг — game_Usoltseva_ModernArt</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/effects.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="site-wrap header_inner">
+        <a class="logo" href="../index.html" aria-label="Современное искусство — на главную">
+          <span class="snake" aria-hidden="true"></span>
+          <span class="logo_text">Современное<br />искусство</span>
+        </a>
+        <nav class="nav" aria-label="Основное меню">
+          <input type="checkbox" id="nav-toggle" class="nav_toggle" aria-label="Открыть меню" />
+          <label for="nav-toggle" class="nav_burger" aria-hidden="true"><span></span></label>
+          <ul class="nav_list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pages/directions.html">Направления</a></li>
+            <li><a href="../pages/gallery.html">Галерея</a></li>
+            <li><a href="../pages/labs.html">Задания</a></li>
+            <li><a href="../pages/course.html" aria-current="page">Курсовая</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="screen active">
+        <h1>Рейтинг игроков</h1>
+
+        <div class="panel" id="last-block" hidden>
+          <h3 id="last-title"></h3>
+          <p id="last-text"></p>
+        </div>
+
+        <div class="buttons">
+          <a class="btn" href="game.html" id="play">Играть</a>
+          <button type="button" class="ghost" id="restart">Начать с начала</button>
+          <a class="btn ghost" href="index.html" id="newname">С новым именем</a>
+        </div>
+
+        <div class="panel wide">
+          <h3>Лучшие игроки</h3>
+          <div class="scroll">
+            <table class="table" id="top-table">
+              <thead>
+                <tr><th>Место</th><th>Игрок</th><th>Этап 1</th><th>Этап 2</th><th>Этап 3</th><th>Всего</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="note" id="top-empty" hidden>Пока никто не сыграл.</p>
+        </div>
+
+        <div class="panel wide" id="history-block" hidden>
+          <h3 id="history-title"></h3>
+          <div class="scroll">
+            <table class="table" id="history-table">
+              <thead>
+                <tr><th>Дата</th><th>Этап</th><th>Сложность</th><th>Баллы</th><th>Итог</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <button type="button" class="ghost" id="clear">Очистить рейтинг</button>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="site-wrap">
+        <div class="footer_grid">
+          <div>
+            <h3>Современное искусство</h3>
+            <p>
+              Учебный сайт о современном искусстве. Разработан Усольцевой Натальей из группы 5130903/40303.
+            </p>
+          </div>
+          <div>
+            <h3>Разделы</h3>
+            <ul>
+              <li><a href="../index.html">Главная</a></li>
+              <li><a href="../pages/directions.html">Направления</a></li>
+              <li><a href="../pages/gallery.html">Галерея</a></li>
+              <li><a href="../pages/labs.html">Задания</a></li>
+              <li><a href="../pages/course.html">Курсовая</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/fx.js"></script>
+    <script src="js/rating.js"></script>
+  </body>
+</html>

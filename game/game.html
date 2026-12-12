@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Игра — game_Usoltseva_ModernArt</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/pictures.css" />
+    <link rel="stylesheet" href="css/field.css" />
+    <link rel="stylesheet" href="css/level1.css" />
+    <link rel="stylesheet" href="css/level3.css" />
+    <link rel="stylesheet" href="css/level3-snake.css" />
+    <link rel="stylesheet" href="css/effects.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="site-wrap header_inner">
+        <a class="logo" href="../index.html" aria-label="Современное искусство — на главную">
+          <span class="snake" aria-hidden="true"></span>
+          <span class="logo_text">Современное<br />искусство</span>
+        </a>
+        <nav class="nav" aria-label="Основное меню">
+          <input type="checkbox" id="nav-toggle" class="nav_toggle" aria-label="Открыть меню" />
+          <label for="nav-toggle" class="nav_burger" aria-hidden="true"><span></span></label>
+          <ul class="nav_list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pages/directions.html">Направления</a></li>
+            <li><a href="../pages/gallery.html">Галерея</a></li>
+            <li><a href="../pages/labs.html">Задания</a></li>
+            <li><a href="../pages/course.html" aria-current="page">Курсовая</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="wrap">
+      <!-- Выбор уровня -->
+      <div id="screen-levels" class="screen active">
+        <h2>Добро пожаловать, <span id="display-name" class="accent"></span></h2>
+        <p class="lead" id="levels-info"></p>
+        <div class="diff">
+          <p class="diff-title">Уровень сложности: <span id="menu-badge"></span></p>
+          <div class="diff-buttons" id="diff-buttons"></div>
+          <p class="note" id="diff-info"></p>
+        </div>
+        <div id="levels-list" class="levels"></div>
+        <a class="btn ghost" href="rating.html">Рейтинг игроков</a>
+        <a class="btn ghost" href="index.html" id="change-player">Сменить наблюдателя</a>
+      </div>
+
+      <!-- Описание перед этапом -->
+      <div id="screen-intro" class="screen">
+        <h2 id="intro-title"></h2>
+        <div class="panel intro">
+          <p id="intro-text"></p>
+          <ul class="intro-list" id="intro-list"></ul>
+        </div>
+        <div class="modes" id="intro-modes" hidden></div>
+        <div class="buttons">
+          <button type="button" id="intro-start">Начать</button>
+          <button type="button" class="ghost" id="intro-back">Назад</button>
+        </div>
+      </div>
+
+      <!-- Игра -->
+      <div id="screen-game" class="screen">
+        <div class="game-top">
+          <span id="hud-badge"></span>
+          <label class="jump">Перейти к этапу:
+            <select id="hud-jump" aria-label="Перейти к другому этапу"></select>
+          </label>
+        </div>
+        <div id="game-header">
+          <span>Этап: <b id="hud-level">1</b></span>
+          <span>Вопрос: <b id="hud-question">1</b></span>
+          <span class="timer">Время: <b id="hud-time">60</b> сек</span>
+          <span class="score">Опыт: <b id="hud-score">0</b></span>
+        </div>
+        <div class="timebar"><div class="timebar-fill" id="timebar"></div></div>
+        <h3 id="question-text" class="question"></h3>
+        <div id="stage"></div>
+        <p id="status" class="status" aria-live="polite"></p>
+        <button type="button" class="ghost" id="btn-finish">Завершить досрочно</button>
+      </div>
+
+      <!-- Итог уровня -->
+      <div id="screen-result" class="screen">
+        <h2 id="result-title">Этап завершён</h2>
+        <p>Ваш результат: <b id="final-score" class="big accent">0</b></p>
+        <p id="result-message" class="lead"></p>
+        <div id="result-buttons" class="buttons"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="site-wrap">
+        <div class="footer_grid">
+          <div>
+            <h3>Современное искусство</h3>
+            <p>
+              Учебный сайт о современном искусстве. Разработан Усольцевой Натальей из группы 5130903/40303.
+            </p>
+          </div>
+          <div>
+            <h3>Разделы</h3>
+            <ul>
+              <li><a href="../index.html">Главная</a></li>
+              <li><a href="../pages/directions.html">Направления</a></li>
+              <li><a href="../pages/gallery.html">Галерея</a></li>
+              <li><a href="../pages/labs.html">Задания</a></li>
+              <li><a href="../pages/course.html">Курсовая</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/fx.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/celebrate.js"></script>
+    <script src="js/levels/level1.js"></script>
+    <script src="js/levels/level2.js"></script>
+    <script src="js/levels/level3.js"></script>
+    <script src="js/levels/level3-snake.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

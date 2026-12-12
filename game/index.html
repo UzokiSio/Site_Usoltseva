@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>game_Usoltseva_ModernArt</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/effects.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="site-wrap header_inner">
+        <a class="logo" href="../index.html" aria-label="Современное искусство — на главную">
+          <span class="snake" aria-hidden="true"></span>
+          <span class="logo_text">Современное<br />искусство</span>
+        </a>
+        <nav class="nav" aria-label="Основное меню">
+          <input type="checkbox" id="nav-toggle" class="nav_toggle" aria-label="Открыть меню" />
+          <label for="nav-toggle" class="nav_burger" aria-hidden="true"><span></span></label>
+          <ul class="nav_list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pages/directions.html">Направления</a></li>
+            <li><a href="../pages/gallery.html">Галерея</a></li>
+            <li><a href="../pages/labs.html">Задания</a></li>
+            <li><a href="../pages/course.html" aria-current="page">Курсовая</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="screen active">
+        <h1>Словесный конструктор</h1>
+        <p class="lead">
+          Соберите фразы о современном искусстве. Находите лишнее, собирайте предложения из слов и картинок,
+          ловите падающие блоки в нужные контейнеры.
+        </p>
+        <form id="login-form" class="login" autocomplete="off">
+          <input type="text" id="username" placeholder="Введите ваше имя" maxlength="15" />
+          <p class="error" id="login-error" hidden></p>
+          <button type="submit">Начать исследование</button>
+        </form>
+        <a class="link" href="rating.html">Рейтинг игроков</a>
+        <div id="leaderboard-preview"></div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="site-wrap">
+        <div class="footer_grid">
+          <div>
+            <h3>Современное искусство</h3>
+            <p>
+              Учебный сайт о современном искусстве. Разработан Усольцевой Натальей из группы 5130903/40303.
+            </p>
+          </div>
+          <div>
+            <h3>Разделы</h3>
+            <ul>
+              <li><a href="../index.html">Главная</a></li>
+              <li><a href="../pages/directions.html">Направления</a></li>
+              <li><a href="../pages/gallery.html">Галерея</a></li>
+              <li><a href="../pages/labs.html">Задания</a></li>
+              <li><a href="../pages/course.html">Курсовая</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/fx.js"></script>
+    <script src="js/start.js"></script>
+  </body>
+</html>

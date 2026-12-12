@@ -1,0 +1,97 @@
+/* Этап 3, альтернативная игра «Змейка» */
+
+/* Этап 3: змейка */
+.snake-field {
+  background: #fbfefc;
+}
+.snake-canvas {
+  position: absolute;
+  left: 0;
+  display: block;
+}
+.snake-banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  background: rgba(241, 250, 245, 0.95);
+  border-bottom: 2px dashed var(--border-color);
+}
+.snake-banner b {
+  color: var(--accent-color);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+.snake-banner .bin-chips {
+  margin: 0 0 0 auto;
+}
+.snake-word {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--text-color);
+  background: #ffffff;
+  border: 2px solid var(--text-color);
+  border-radius: 4px;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.snake-word.eaten {
+  animation: burst 0.4s ease-in forwards;
+}
+.snake-word.bad-word {
+  color: #ffffff;
+  background: var(--error-color);
+  border-color: var(--error-color);
+}
+.snake-word.hide {
+  opacity: 0;
+}
+.dpad {
+  display: none;
+  grid-template-columns: repeat(3, 56px);
+  grid-template-areas: ". up ." "left down right";
+  gap: 6px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.dpad button {
+  width: 56px;
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  font-size: 1.4rem;
+  touch-action: manipulation;
+}
+.dpad-up {
+  grid-area: up;
+}
+.dpad-left {
+  grid-area: left;
+}
+.dpad-down {
+  grid-area: down;
+}
+.dpad-right {
+  grid-area: right;
+}
+@media (pointer: coarse), (max-width: 640px) {
+  .dpad {
+      display: grid;
+    }
+}
