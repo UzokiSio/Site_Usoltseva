@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Задание Слова" />
+    <title>Слова — Современное искусство</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/words.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap header_inner">
+        <a class="logo" href="../index.html" aria-label="Современное искусство — на главную">
+          <span class="snake" aria-hidden="true"></span>
+          <span class="logo_text">Современное<br />искусство</span>
+        </a>
+        <nav class="nav" aria-label="Основное меню">
+          <input type="checkbox" id="nav-toggle" class="nav_toggle" aria-label="Открыть меню" />
+          <label for="nav-toggle" class="nav_burger" aria-hidden="true"><span></span></label>
+          <ul class="nav_list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="directions.html">Направления</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="labs.html">Задания</a></li>
+            <li><a href="course.html">Курсовая</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="page-title">
+        <div class="wrap">
+          <p class="crumbs">
+            <a href="../index.html">Главная</a> / <a href="labs.html">Задания</a> / Слова
+          </p>
+          <h1>Задание «Слова»</h1>
+          <p>
+            Введите слова через тире до 200 символов и нажмите «Разобрать». 
+          </p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="wrap">
+          <div class="words">
+            <section class="words_b1" aria-label="Блок 1: ввод и выбранные слова">
+              <form class="words_form" id="words-form">
+                <input
+                  class="words_input"
+                  id="words-input"
+                  type="text"
+                  maxlength="200"
+                  value="лес - бочка - 20 - бык - крик - 3 - Бок"
+                  aria-label="Строка со словами через тире"
+                />
+                <button class="btn" type="submit">Разобрать</button>
+              </form>
+              <p class="words_array" id="words-array" hidden></p>
+              <h3 class="words_label">Выбранные слова</h3>
+              <div class="words_out" id="words-out" aria-live="polite"></div>
+            </section>
+            <section class="words_b2" aria-label="Блок 2: поле для перетаскивания">
+              <h3 class="words_label">Перетащите овалы сюда</h3>
+              <div class="words_field" id="words-field2"></div>
+            </section>
+            <section class="words_b3" aria-label="Блок 3: разобранные слова">
+              <h3 class="words_label">Разобранные слова</h3>
+              <div class="words_strip" id="words-field3"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <script src="../js/words.js"></script>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer_grid">
+          <div>
+            <h3>Современное искусство</h3>
+            <p>
+              Учебный сайт о современном искусстве. Разработан Усольцевой Натальей из группы 5130903/40303.
+            </p>
+          </div>
+          <div>
+            <h3>Разделы</h3>
+            <ul>
+              <li><a href="../index.html">Главная</a></li>
+              <li><a href="directions.html">Направления</a></li>
+              <li><a href="gallery.html">Галерея</a></li>
+              <li><a href="labs.html">Задания</a></li>
+              <li><a href="course.html">Курсовая</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
